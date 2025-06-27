@@ -20,7 +20,7 @@ Automação completa com Selenium, geração de relatórios em Excel e PDF.
 🔹 [Sistema de Reservas para Restaurantes](https://github.com/thhiagomedeiros/sistema_reservas)  
 Aplicação simples para controle de reservas, com campos de data, hora, cliente e status.
 
-🔹 [Dashboard Financeiro - Sushiato](https://github.com/thhiagomedeiros/dashboard_sushiato)  
+🔹 [Dashboard Financeiro para Restaurantes](https://github.com/thhiagomedeiros/dashboard)  
 Análise personalizada para restaurante japonês com foco em gestão diária.
 
 *→ Mais projetos em breve...*
@@ -29,9 +29,9 @@ Análise personalizada para restaurante japonês com foco em gestão diária.
 
 ## 📫 Contato
 
-- Instagram: [@sr.bacura](https://instagram.com/sr.bacura)
+- Instagram: [@tms.digital](https://www.instagram.com/tms.digital/)
 - LinkedIn: [linkedin.com/in/thiagomedeiros](https://www.linkedin.com/in/thiagomedeiros)
-- E-mail: **thiagomedeiros@gmail.com**
+- E-mail: **thhiagomedeiros@gmail.com**
 
 ---
 
