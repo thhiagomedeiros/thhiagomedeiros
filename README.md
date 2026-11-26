@@ -31,7 +31,7 @@ Análise personalizada para restaurante japonês com foco em gestão diária.
 
 - Instagram: [@tms.digital](https://www.instagram.com/tms.digital/)
 - LinkedIn: [linkedin.com/in/thiagomedeiros](https://www.linkedin.com/in/thiagomedeiros)
-- E-mail: **thhiagomedeiros@gmail.com**
+- E-mail: **thiagomedeiros-eng@outlook.com**
 
 ---
 
